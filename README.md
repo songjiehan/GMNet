@@ -1,8 +1,8 @@
 # GMNet: depth completion utilities
 
-Selected components from an independent PyTorch implementation of **GMNet: Multi-Sensor Fusion Graph Propagation for Depth Completion in Open-Pit Mining Scenes**.
+We are releasing the PyTorch code for **GMNet: Multi-Sensor Fusion Graph Propagation for Depth Completion in Open-Pit Mining Scenes** in stages.
 
-This repository provides standalone utilities, not the full network or a pipeline for reproducing the reported benchmarks. It contains no datasets, trained weights, or training scripts.
+Because the codebase is large, we are organizing and reviewing each module before uploading it. Camera projection, back-projection, and depth evaluation utilities are available now.
 
 ## Quick start
 
