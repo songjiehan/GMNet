@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/gmnet/
+!/gmnet/__init__.py
+!/gmnet/geometry.py
+!/gmnet/metrics.py
+!/tests/
+!/tests/test_utils.py
