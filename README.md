@@ -2,12 +2,19 @@
 
 GMNet combines sparse LiDAR measurements with RGB images to estimate depth between scan lines while preserving the edges of mine benches.
 
-## Research highlights
+## Highlights
 
-- GMNet selects neighbors in 3D to limit depth propagation across mine bench edges.
-- Pixelwise confidence controls how image cues refine LiDAR depth estimates.
-- The loss prioritizes sparsely sampled areas and penalizes surface normal errors.
-- On AutoMine, GMNet reduces root mean square error by 25.4%–32.5% relative to BP-Net.
+- Research highlight 1<br>
+  GMNet selects neighbors in 3D to limit depth propagation across mine bench edges.
+
+- Research highlight 2<br>
+  Pixelwise confidence controls how image cues refine LiDAR depth estimates.
+
+- Research highlight 3<br>
+  The loss prioritizes sparsely sampled areas and penalizes surface normal errors.
+
+- Research highlight 4<br>
+  On AutoMine, GMNet reduces root mean square error by 25.4%–32.5% relative to BP-Net.
 
 ## Release status
 
