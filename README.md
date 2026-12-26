@@ -1,8 +1,17 @@
-# GMNet: depth completion utilities
+# GMNet: Multi-Sensor Fusion Graph Propagation for Depth Completion in Open-Pit Mining Scenes
 
-We are releasing the PyTorch code for **GMNet: Multi-Sensor Fusion Graph Propagation for Depth Completion in Open-Pit Mining Scenes** in stages.
+GMNet combines sparse LiDAR measurements with RGB images to estimate depth between scan lines while preserving the edges of mine benches.
 
-Because the codebase is large, we are organizing and reviewing each module before uploading it. Camera projection, back-projection, and depth evaluation utilities are available now.
+## Research highlights
+
+- GMNet selects neighbors in 3D to limit depth propagation across mine bench edges.
+- Pixelwise confidence controls how image cues refine LiDAR depth estimates.
+- The loss prioritizes sparsely sampled areas and penalizes surface normal errors.
+- On AutoMine, GMNet reduces root mean square error by 25.4%–32.5% relative to BP-Net.
+
+## Release status
+
+Given the size of the PyTorch codebase, we are reviewing and releasing it module by module. The current release includes camera projection, back-projection, and depth evaluation utilities. The AutoMine results above refer to the full model described in the paper.
 
 ## Quick start
 
